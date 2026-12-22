@@ -1,0 +1,1610 @@
+{
+ "v": 1,
+ "fecha": "2026-12-22T15:51:37.344Z",
+ "listas": {
+  "C": [
+   [
+    0,
+    "*** PERSONAL PROPIO ***"
+   ],
+   [
+    2,
+    "AG PRUDEN"
+   ],
+   [
+    3,
+    "AIRECOOL"
+   ],
+   [
+    4,
+    "ALARI"
+   ],
+   [
+    5,
+    "ARAMARK"
+   ],
+   [
+    6,
+    "AUTOGAS"
+   ],
+   [
+    7,
+    "BESSEL"
+   ],
+   [
+    41,
+    "BLUERED"
+   ],
+   [
+    45,
+    "CAMBIASSO SRL"
+   ],
+   [
+    8,
+    "CDKOT"
+   ],
+   [
+    35,
+    "CESETTI"
+   ],
+   [
+    48,
+    "CRISFERR SRL"
+   ],
+   [
+    59,
+    "DATCO SA."
+   ],
+   [
+    1,
+    "ECO-ENERGIA"
+   ],
+   [
+    54,
+    "ELIMEC"
+   ],
+   [
+    9,
+    "ENVAIRO"
+   ],
+   [
+    10,
+    "EPX CONTRUCCIONES"
+   ],
+   [
+    11,
+    "ESIT"
+   ],
+   [
+    12,
+    "EXPRESSBEER"
+   ],
+   [
+    13,
+    "EZCA"
+   ],
+   [
+    50,
+    "FASTER"
+   ],
+   [
+    14,
+    "FUEGOS DEL SUR"
+   ],
+   [
+    15,
+    "FUNCION DIGITAL"
+   ],
+   [
+    56,
+    "GEOMOV"
+   ],
+   [
+    57,
+    "GEOTAB"
+   ],
+   [
+    40,
+    "IBOC - COBI"
+   ],
+   [
+    16,
+    "INCER - URSAM"
+   ],
+   [
+    36,
+    "ITURAM"
+   ],
+   [
+    17,
+    "JOSE VARGAS"
+   ],
+   [
+    18,
+    "KERNIUM"
+   ],
+   [
+    19,
+    "LA EMPRENDEDORA"
+   ],
+   [
+    42,
+    "LIFETEC"
+   ],
+   [
+    47,
+    "LOSADA SRL"
+   ],
+   [
+    51,
+    "MATHIL"
+   ],
+   [
+    37,
+    "MICHELLINE"
+   ],
+   [
+    20,
+    "MIRICH"
+   ],
+   [
+    52,
+    "NATURALGAS"
+   ],
+   [
+    21,
+    "NEW POWER"
+   ],
+   [
+    61,
+    "NH CLIMATIZACIONES"
+   ],
+   [
+    22,
+    "OCE MANTENIMIENTO"
+   ],
+   [
+    23,
+    "PAUMA - CLEAN CITTY"
+   ],
+   [
+    25,
+    "PAUMA - CLEAN CITY"
+   ],
+   [
+    24,
+    "PUNTO PRET"
+   ],
+   [
+    43,
+    "RIO MANSO"
+   ],
+   [
+    62,
+    "RN CLIMATIZACIONES"
+   ],
+   [
+    60,
+    "RONGOA"
+   ],
+   [
+    44,
+    "ROYALVENDIN"
+   ],
+   [
+    26,
+    "RP SEGURIDAD ELECTRONICA"
+   ],
+   [
+    38,
+    "SAFER"
+   ],
+   [
+    39,
+    "SIEMENS"
+   ],
+   [
+    46,
+    "SIPEL SRL"
+   ],
+   [
+    27,
+    "SYNKRO"
+   ],
+   [
+    28,
+    "TECNITAL"
+   ],
+   [
+    29,
+    "TECNOLED"
+   ],
+   [
+    30,
+    "TECNOSERV"
+   ],
+   [
+    34,
+    "TIXON"
+   ],
+   [
+    31,
+    "VALLS"
+   ],
+   [
+    53,
+    "VECTER"
+   ],
+   [
+    58,
+    "VECTOR"
+   ],
+   [
+    32,
+    "VIA DIGITAL"
+   ],
+   [
+    33,
+    "VOLTU MOTOR"
+   ],
+   [
+    49,
+    "WORKTECH"
+   ],
+   [
+    63,
+    "SIS"
+   ],
+   [
+    64,
+    "BIOSERV"
+   ],
+   [
+    65,
+    "DAFRE"
+   ],
+   [
+    66,
+    " ARMOR SRL"
+   ]
+  ],
+  "P": [
+   [
+    1,
+    "Dotta Belen",
+    [
+     "CALIDAD",
+     "ENVASADO",
+     "EyS",
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "1111111111",
+    "1"
+   ],
+   [
+    2,
+    "Alejandro Godoy",
+    [
+     "CALIDAD",
+     "ENVASADO",
+     "EyS",
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "1111111111",
+    "1"
+   ],
+   [
+    3,
+    "Reyes Facundo",
+    [
+     "CALIDAD",
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "1111111111",
+    "1"
+   ],
+   [
+    4,
+    "Pires Gaston",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "1111111111",
+    "1"
+   ],
+   [
+    9,
+    "Marconi Victor",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "1111111111",
+    "1"
+   ],
+   [
+    10,
+    "Sequeira Hector",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "1111111111",
+    "1"
+   ],
+   [
+    13,
+    "Pascucciello Ezequiel",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "0000000000",
+    "1"
+   ],
+   [
+    15,
+    "Lavoy Sergio",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "0000000000",
+    "1"
+   ],
+   [
+    16,
+    "Fernandes Juan",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "0000000000",
+    "1"
+   ],
+   [
+    17,
+    "Ratniuk Ivan",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "0000000000",
+    "1"
+   ],
+   [
+    18,
+    "Duarte Nahir",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "0000000000",
+    "1"
+   ],
+   [
+    19,
+    "Cerrudo Paula",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "0000000000",
+    "1"
+   ],
+   [
+    20,
+    "Barboza Hernan",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "0000000000",
+    "1"
+   ],
+   [
+    21,
+    "Cuesta Romina",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "0000000000",
+    "1"
+   ],
+   [
+    22,
+    "Ficarra Gerardo",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "0000000000",
+    "1"
+   ],
+   [
+    23,
+    "Luis Manzione",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "0000000000",
+    "1"
+   ],
+   [
+    25,
+    "Perez Yesica",
+    [
+     "CALIDAD",
+     "ENVASADO",
+     "EyS",
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "1111111111",
+    "1"
+   ],
+   [
+    27,
+    "Fulco Sergio",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "0000000000",
+    "1"
+   ],
+   [
+    28,
+    "Adrian Perales",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "1111111111",
+    "1"
+   ],
+   [
+    29,
+    "Mateo Rosell",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "1111111111",
+    "1"
+   ],
+   [
+    30,
+    "Maldonado Pablo",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "1111111111",
+    "1"
+   ],
+   [
+    32,
+    "Frega Lucio",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "1111111111",
+    "1"
+   ],
+   [
+    33,
+    "Dodero Mena Federico",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "1111111111",
+    "1"
+   ],
+   [
+    34,
+    "Valdamarin Paula",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "1111111111",
+    "1"
+   ],
+   [
+    35,
+    "Walker Guzman",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "1111111111",
+    "1"
+   ],
+   [
+    38,
+    "Sergio Cunibertti",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "1111111111",
+    "1"
+   ],
+   [
+    39,
+    "Cynthia Discioscia",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "1111111111",
+    "1"
+   ],
+   [
+    40,
+    "Mariano Fernandez",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "1111111111",
+    "1"
+   ],
+   [
+    41,
+    "Nicolas Ruiz",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "0000000000",
+    "1"
+   ],
+   [
+    42,
+    "German Vargas",
+    [
+     "LOGISTICA",
+     "OTRO"
+    ],
+    "1111111111",
+    "1"
+   ]
+  ],
+  "T": [
+   [
+    1,
+    "SANDRA SANTILLA"
+   ],
+   [
+    2,
+    "MAURICIO ARIAS"
+   ],
+   [
+    3,
+    "MAXIMILIANO CARDOZO"
+   ],
+   [
+    4,
+    "LAURA VILLAN"
+   ],
+   [
+    5,
+    "AGUSTIN GUILLARD"
+   ],
+   [
+    6,
+    "FRANCO MURILLO"
+   ],
+   [
+    7,
+    "CAMILA RIFICI"
+   ],
+   [
+    8,
+    "FACUNDO REYES"
+   ],
+   [
+    9,
+    "LUCIANA KEEGAN"
+   ],
+   [
+    11,
+    "NOELIA HONS"
+   ],
+   [
+    12,
+    "ALEJANDRO GODOY"
+   ],
+   [
+    13,
+    "FELIPE VEZBICKAS"
+   ],
+   [
+    14,
+    "YESICA ALEJANDRA DIAZ"
+   ],
+   [
+    15,
+    "MICAELA RODRIGUEZ"
+   ],
+   [
+    16,
+    "FRANCISCA CAROLINA QUINTANA CONTRERA"
+   ],
+   [
+    17,
+    "ANDREA RODRIGUEZ"
+   ],
+   [
+    18,
+    "EDGARDO PULICE"
+   ],
+   [
+    19,
+    "GISELA RIDELA"
+   ],
+   [
+    20,
+    "BENITEZ MARIA DE LOS ANGELES"
+   ],
+   [
+    21,
+    "YESICA PEREZ"
+   ],
+   [
+    22,
+    "SERGIO CUNIBERTTI"
+   ],
+   [
+    23,
+    "HUMBERTO CAMPOS"
+   ],
+   [
+    24,
+    "PABLO SCURRA"
+   ],
+   [
+    25,
+    "TIZIANO BRACAMONTE"
+   ],
+   [
+    26,
+    "JORGE WOICIK"
+   ],
+   [
+    27,
+    "YANELLA GARVIZU"
+   ],
+   [
+    28,
+    "FACUNDO MESA"
+   ],
+   [
+    29,
+    "RUTH APABLAZA"
+   ],
+   [
+    30,
+    "FACUNDO MEZA"
+   ],
+   [
+    31,
+    "LEANDRO PUENTE "
+   ]
+  ],
+  "E": [
+   [
+    "EyS",
+    "Servicios",
+    "PTE",
+    "TK Soda Caustica (Conc. - 48 %)"
+   ],
+   [
+    "EyS",
+    "A",
+    "Area Humeda",
+    "Aireador"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "PTE",
+    "Ecualizador"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "PTE",
+    "Aireador"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "PTE",
+    "Camara de Contacto"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "PTE",
+    "Sedimentador"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "PTE",
+    "BioFiltro"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "PTE",
+    "Espesador de Lodos"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "PTA",
+    "TK Ablandador 1"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "PTA",
+    "TK Ablandador 2"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "PTA",
+    "TK Semiblanda"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "PTA",
+    "TK Agua Cruda (28 M3)"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "PTA",
+    "TK Agua Clorada"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "PTA",
+    "Gac N° 1"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "PTA",
+    "Gac N° 2"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "PTA",
+    "Gac Bidones"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "PTA",
+    "Salero"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "PTA",
+    "TK Residencia Agua Cruda"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "Sala de Caldera",
+    "Caldera Gonella"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "Sala de Caldera",
+    "Tk de Alimentacion Agua a caldera"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "Tanques",
+    "Tk Soda Caustica (Conc. - 50 %)"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "Tanques",
+    "Tk Soda Recuperada N° 1"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "Tanques",
+    "Tk Soda Recuperada N° 2"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "Sala de CIP",
+    "TK Agua Recuperada (10 M3)"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "Sala de CIP",
+    "TK Soda Caustica (Conc. - 2%, 10 M3)"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "Sala de CIP",
+    "TK Desinfectante (10 M3)"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "Sala de CIP",
+    "TK Agua Caliente (10 M3)"
+   ],
+   [
+    "EyS",
+    "Servicios",
+    "Sala de CIP",
+    "TK Agua Fresca (10 M3)"
+   ],
+   [
+    "EyS",
+    "Elaboracion",
+    "Jarabe Simple",
+    "TK Agua Recuperada"
+   ],
+   [
+    "EyS",
+    "Elaboracion",
+    "Jarabe Simple",
+    "TK Disolutor N° 1"
+   ],
+   [
+    "EyS",
+    "Elaboracion",
+    "Jarabe Simple",
+    "TK Disolutor N° 2"
+   ],
+   [
+    "EyS",
+    "Elaboracion",
+    "Jarabe Simple",
+    "TK Disolutor N° 3"
+   ],
+   [
+    "EyS",
+    "Elaboracion",
+    "Jarabe Simple",
+    "TK Agua Caliente"
+   ],
+   [
+    "EyS",
+    "Elaboracion",
+    "Jarabe Simple",
+    "TK Rebombeo"
+   ],
+   [
+    "EyS",
+    "Elaboracion",
+    "Jarabe Terminado",
+    "Tk Jarabe Terminado N° 1"
+   ],
+   [
+    "EyS",
+    "Elaboracion",
+    "Jarabe Terminado",
+    "Tk Jarabe Terminado N° 2"
+   ],
+   [
+    "EyS",
+    "Elaboracion",
+    "Jarabe Terminado",
+    "Tk Jarabe Terminado N° 3"
+   ],
+   [
+    "EyS",
+    "Elaboracion",
+    "Jarabe Terminado",
+    "Tk Jarabe Terminado N° 4"
+   ],
+   [
+    "EyS",
+    "Elaboracion",
+    "Jarabe Terminado",
+    "Tk Jarabe Terminado N° 5"
+   ],
+   [
+    "EyS",
+    "Elaboracion",
+    "Jarabe Terminado",
+    "Tk Jarabe Terminado N° 6"
+   ],
+   [
+    "EyS",
+    "Elaboracion",
+    "Jarabe Terminado",
+    "Tk Jarabe Terminado N° 7"
+   ],
+   [
+    "EyS",
+    "Elaboracion",
+    "Jarabe Terminado",
+    "Tk Jarabe Terminado N° 8"
+   ],
+   [
+    "EyS",
+    "Elaboracion",
+    "Jarabe Terminado",
+    "Tk Jarabe Terminado N° 9"
+   ],
+   [
+    "EyS",
+    "Elaboracion",
+    "Jarabe Terminado",
+    "Tk Jarabe Terminado N° 10"
+   ],
+   [
+    "EyS",
+    "Elaboracion",
+    "Jarabe Terminado",
+    "Tk Jarabe Terminado N° 11"
+   ],
+   [
+    "EyS",
+    "Elaboracion",
+    "Jarabe Terminado",
+    "TK Pulmon"
+   ],
+   [
+    "EyS",
+    "Elaboracion",
+    "Sala de Sales",
+    "TK Disolutor de Pectina"
+   ],
+   [
+    "ENVASADO",
+    "Línea Vidrio",
+    "Area Humeda",
+    "Lavadora Botellas"
+   ],
+   [
+    "LOGISTICA",
+    "Isla Ecológica",
+    "Sector derrame",
+    "TK Producto derramado"
+   ]
+  ],
+  "S": [
+   "CALIDAD",
+   "ENVASADO",
+   "EyS",
+   "LOGISTICA",
+   "OTRO"
+  ],
+  "alt26": {
+   "1": 2,
+   "2": 4,
+   "3": 1,
+   "5": 1,
+   "6": 1,
+   "8": 1,
+   "10": 1
+  }
+ },
+ "usuarios": {
+  "admin": "7c1e89580ae61f4793cdd7f03ba654653c5eb6c31b9a464d5a0ce743a396b592",
+  "users": [
+   {
+    "u": "Usuario1",
+    "n": "Usuario1",
+    "h": "faa5a0e48ae5c51d43cdf8d0045962c5fdb0b318f9b3a6bbe4df42d19d9c8615",
+    "pid": "",
+    "on": 1
+   },
+   {
+    "u": "Usuario2",
+    "n": "Usuario2",
+    "h": "1db426dced08edd7aaaa01467bced9168f6509bbaf83c5f6d389b0b49e2d4823",
+    "pid": "",
+    "on": 1
+   },
+   {
+    "u": "Usuario3",
+    "n": "Usuario3",
+    "h": "e398abc1ab4107bf0b731e5b5688fb6b1633d9c8d56b49c6814da1b33cc383b4",
+    "pid": "",
+    "on": 1
+   },
+   {
+    "u": "Usuario4",
+    "n": "Usuario4",
+    "h": "ee2971573fcb8d9ea56ada1a43884e96e43da31d128218d6b2d1b426a3f7576f",
+    "pid": "",
+    "on": 1
+   }
+  ]
+ },
+ "numero": 2436,
+ "permisos": [
+  {
+   "n": 2435,
+   "ts": 1797950960497,
+   "sol": "Mateo Rosell",
+   "con": "LA EMPRENDEDORA",
+   "sec": "LOGISTICA",
+   "ubi": "comedor del cd ",
+   "desc": "remodelacion de comedor ( demolicion de pared de durlock) ",
+   "f1": "2026-12-22",
+   "f2": "2026-12-22",
+   "an": "15,18,20,22",
+   "by": "Usuario1",
+   "st": "{\"tools\":[18,6],\"fix\":0,\"f1\":\"2026-12-22\",\"h1\":7,\"f2\":\"2026-12-22\",\"h2\":17,\"sol\":\"29\",\"con\":19,\"pers\":[],\"p1\":\"Reynoso Daniel Ojeda martin  Faramiñan Agustín\",\"p2\":\"Reynoso Daniel Ojeda martin  Faramiñan Agustín\",\"desc\":\"remodelacion de comedor ( demolicion de pared de durlock) \",\"sec\":\"LOGISTICA\",\"ubi\":\"comedor del cd \",\"rk\":[12,11,31,4,24,20],\"epp\":[0,2,3,4,7,6,5],\"prot\":[],\"ec\":[],\"org\":[2,1],\"req\":[4,0],\"doc\":[3],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":1,\"aro\":1,\"tec\":\"MP 27 • YANELLA GARVIZU\",\"ver\":\"Perez Yesica\",\"num\":2435}"
+  },
+  {
+   "n": 2434,
+   "ts": 1797942365500,
+   "sol": "Valdamarin Paula",
+   "con": "VECTOR",
+   "sec": "LOGISTICA",
+   "ubi": "warehouse",
+   "desc": "reparacion de desague ",
+   "f1": "2026-12-22",
+   "f2": "2026-12-22",
+   "an": "12,18,20,22,24",
+   "by": "Usuario1",
+   "st": "{\"tools\":[22,7,5,2,8],\"fix\":0,\"f1\":\"2026-12-22\",\"h1\":10,\"f2\":\"2026-12-22\",\"h2\":17,\"sol\":\"34\",\"con\":58,\"pers\":[],\"p1\":\"Santiago Salas, Martin Serrano\",\"p2\":\"Martin Serrano\",\"desc\":\"reparacion de desague \",\"sec\":\"LOGISTICA\",\"ubi\":\"warehouse\",\"rk\":[11,31,10,27,28],\"epp\":[2,0,7,6],\"prot\":[1,2,9],\"ec\":[],\"org\":[0,2,3],\"req\":[4,1,0],\"doc\":[6],\"alt\":\"6\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":1,\"aro\":1,\"tec\":\"MP 31 • LEANDRO PUENTE \",\"ver\":\"Alejandro Godoy\",\"num\":2434}"
+  },
+  {
+   "n": 2433,
+   "ts": 1797881299816,
+   "sol": "Valdamarin Paula",
+   "con": "DAFRE",
+   "sec": "LOGISTICA",
+   "ubi": "FRENTE A SERVICIO MEDICO ",
+   "desc": "CORTE Y PICADO DE HORMIGON ",
+   "f1": "2026-12-23",
+   "f2": "2026-12-23",
+   "an": "15,18,20,22",
+   "by": "Usuario1",
+   "st": "{\"tools\":[31,11,13,18,15],\"fix\":0,\"f1\":\"2026-12-23\",\"h1\":8,\"f2\":\"2026-12-23\",\"h2\":17,\"sol\":\"34\",\"con\":65,\"pers\":[],\"p1\":\"CANDIA, Néstor Javier – 20-36199876-7 CANDIA, Pedro Ramón – 23-32303889-9 CANDIA, Sergio Oscar – 20-30956874-6 NOGUERA, Juan Marcelo – 20-23404664-1 NOGUERA, Juan Sebastián – 20-46431844-6\",\"p2\":\"CANDIA, Néstor Javier – 20-36199876-7 CANDIA, Pedro Ramón – 23-32303889-9 CANDIA, Sergio Oscar – 20-30956874-6 NOGUERA, Juan Marcelo – 20-23404664-1 NOGUERA, Juan Sebastián – 20-46431844-6\",\"desc\":\"CORTE Y PICADO DE HORMIGON \",\"sec\":\"LOGISTICA\",\"ubi\":\"FRENTE A SERVICIO MEDICO \",\"rk\":[11,14,31,28,27,24,4,20],\"epp\":[0,2,3,4,6],\"prot\":[],\"ec\":[],\"org\":[0,2,1,3],\"req\":[4,0,1],\"doc\":[3],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":1,\"aro\":1,\"tec\":\"MP 29 • RUTH APABLAZA\",\"ver\":\"Alejandro Godoy\",\"num\":2433}"
+  },
+  {
+   "n": 2432,
+   "ts": 1797880142353,
+   "sol": "Mateo Rosell",
+   "con": " ARMOR SRL",
+   "sec": "LOGISTICA",
+   "ubi": "ASCENSOR ",
+   "desc": "mantenimiento de ascensores del mes de Diciembre",
+   "f1": "2026-12-21",
+   "f2": "2026-12-21",
+   "an": "",
+   "by": "Usuario1",
+   "st": "{\"tools\":[],\"fix\":0,\"f1\":\"2026-12-21\",\"h1\":9,\"f2\":\"2026-12-21\",\"h2\":17,\"sol\":\"29\",\"con\":66,\"pers\":[],\"p1\":\"Nicolas Fernandez\",\"p2\":\"Nicolas Fernandez\",\"desc\":\"mantenimiento de ascensores del mes de Diciembre\",\"sec\":\"LOGISTICA\",\"ubi\":\"ASCENSOR \",\"rk\":[11,1,12,31],\"epp\":[2,6],\"prot\":[],\"ec\":[],\"org\":[],\"req\":[],\"doc\":[],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":0,\"aro\":0,\"tec\":\"\",\"ver\":\"Alejandro Godoy\",\"num\":2432}"
+  },
+  {
+   "n": 2431,
+   "ts": 1797611985883,
+   "sol": "Marconi Victor",
+   "con": "SYNKRO",
+   "sec": "LOGISTICA",
+   "ubi": "taller de zorras",
+   "desc": "Calibración de Telemetría en Zorras con tensión de 24V DC.",
+   "f1": "2026-12-19",
+   "f2": "2026-12-19",
+   "an": "17",
+   "by": "Usuario1",
+   "st": "{\"tools\":[],\"fix\":0,\"f1\":\"2026-12-19\",\"h1\":8,\"f2\":\"2026-12-19\",\"h2\":13,\"sol\":\"9\",\"con\":27,\"pers\":[],\"p1\":\"Nahuel Costilla\",\"p2\":\"Nahuel Costilla\",\"desc\":\"Calibración de Telemetría en Zorras con tensión de 24V DC.\",\"sec\":\"LOGISTICA\",\"ubi\":\"taller de zorras\",\"rk\":[11,31,28,27,29],\"epp\":[0,6,2],\"prot\":[],\"ec\":[],\"org\":[],\"req\":[0],\"doc\":[],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":0,\"aro\":0,\"tec\":\"\",\"ver\":\"Alejandro Godoy\",\"num\":2431}"
+  },
+  {
+   "n": 2430,
+   "ts": 1797435593676,
+   "sol": "Fulco Sergio",
+   "con": "RONGOA",
+   "sec": "LOGISTICA",
+   "ubi": "Total CD ",
+   "desc": "limpieza de cámaras de seguridad ",
+   "f1": "2026-12-17",
+   "f2": "2026-12-17",
+   "an": "7,9,12,17,18,20,21,22,24",
+   "by": "Usuario1",
+   "st": "{\"tools\":[2],\"fix\":0,\"f1\":\"2026-12-17\",\"h1\":7,\"f2\":\"2026-12-17\",\"h2\":17,\"sol\":\"27\",\"con\":60,\"pers\":[],\"p1\":\"OLIVA, DIEGO SEBASTIAN - DNI 27642481  HERNANDEZ, NICOLAS - DNI 44357431\",\"p2\":\"OLIVA, DIEGO SEBASTIAN - DNI 27642481  HERNANDEZ, NICOLAS - DNI 44357431\",\"desc\":\"limpieza de cámaras de seguridad \",\"sec\":\"LOGISTICA\",\"ubi\":\"Total CD \",\"rk\":[11,10,31,30,28,27],\"epp\":[0,2,3,7,6],\"prot\":[2,4,6],\"ec\":[],\"org\":[0,1,2,3],\"req\":[4,1],\"doc\":[6],\"alt\":\"4\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":1,\"aro\":1,\"tec\":\"MP 25 • TIZIANO BRACAMONTE\",\"ver\":\"Alejandro Godoy\",\"num\":2430}"
+  },
+  {
+   "n": 2429,
+   "ts": 1797365311231,
+   "sol": "Marconi Victor",
+   "con": "SYNKRO",
+   "sec": "LOGISTICA",
+   "ubi": "taller de zorras",
+   "desc": "Calibración de Telemetría en Zorras con tensión de 24V DC.",
+   "f1": "2026-12-17",
+   "f2": "2026-12-17",
+   "an": "17",
+   "by": "Usuario1",
+   "st": "{\"tools\":[],\"fix\":0,\"f1\":\"2026-12-17\",\"h1\":8,\"f2\":\"2026-12-17\",\"h2\":13,\"sol\":\"9\",\"con\":27,\"pers\":[],\"p1\":\"Nahuel ....\",\"p2\":\"Nahuel .....\",\"desc\":\"Calibración de Telemetría en Zorras con tensión de 24V DC.\",\"sec\":\"LOGISTICA\",\"ubi\":\"taller de zorras\",\"rk\":[11,31,28,27,29],\"epp\":[0,6,2],\"prot\":[],\"ec\":[],\"org\":[],\"req\":[0],\"doc\":[],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":0,\"aro\":0,\"tec\":\"\",\"ver\":\"Alejandro Godoy\",\"num\":2429}"
+  },
+  {
+   "n": 2428,
+   "ts": 1797361263199,
+   "sol": "Valdamarin Paula",
+   "con": "VECTOR",
+   "sec": "LOGISTICA",
+   "ubi": "warehouse",
+   "desc": "reparación de techo y colocación de red anticaída ",
+   "f1": "2026-12-21",
+   "f2": "2026-12-21",
+   "an": "12,18,20,22,24",
+   "by": "Usuario1",
+   "st": "{\"tools\":[22,7,5,2,8],\"fix\":0,\"f1\":\"2026-12-21\",\"h1\":8,\"f2\":\"2026-12-21\",\"h2\":17,\"sol\":\"34\",\"con\":58,\"pers\":[],\"p1\":\"Santiago Salas, Leandro Puente, Martin Serrano\",\"p2\":\" leandro puente\",\"desc\":\"reparación de techo y colocación de red anticaída \",\"sec\":\"LOGISTICA\",\"ubi\":\"warehouse\",\"rk\":[11,31,10,27,28],\"epp\":[2,0,7,6],\"prot\":[1,2,9],\"ec\":[],\"org\":[0,2,3],\"req\":[4,1,0],\"doc\":[6],\"alt\":\"6\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":1,\"aro\":1,\"tec\":\"MP 25 • TIZIANO BRACAMONTE\",\"ver\":\"Alejandro Godoy\",\"num\":2428}"
+  },
+  {
+   "n": 2427,
+   "ts": 1797350056088,
+   "sol": "Valdamarin Paula",
+   "con": "DAFRE",
+   "sec": "LOGISTICA",
+   "ubi": "FRENTE A SERVICIO MEDICO ",
+   "desc": "CORTE Y PICADO DE HORMIGON ",
+   "f1": "2026-12-16",
+   "f2": "2026-12-16",
+   "an": "15,18,20,22",
+   "by": "Usuario1",
+   "st": "{\"tools\":[31,11,13,18,15],\"fix\":0,\"f1\":\"2026-12-16\",\"h1\":8,\"f2\":\"2026-12-16\",\"h2\":17,\"sol\":\"34\",\"con\":65,\"pers\":[],\"p1\":\"CANDIA, Néstor Javier – 20-36199876-7 CANDIA, Pedro Ramón – 23-32303889-9 CANDIA, Sergio Oscar – 20-30956874-6 NOGUERA, Juan Marcelo – 20-23404664-1 NOGUERA, Juan Sebastián – 20-46431844-6\",\"p2\":\"CANDIA, Néstor Javier – 20-36199876-7 CANDIA, Pedro Ramón – 23-32303889-9 CANDIA, Sergio Oscar – 20-30956874-6 NOGUERA, Juan Marcelo – 20-23404664-1 NOGUERA, Juan Sebastián – 20-46431844-6\",\"desc\":\"CORTE Y PICADO DE HORMIGON \",\"sec\":\"LOGISTICA\",\"ubi\":\"FRENTE A SERVICIO MEDICO \",\"rk\":[11,14,31,28,27,24,4,20],\"epp\":[0,2,3,4,6],\"prot\":[],\"ec\":[],\"org\":[0,2,1,3],\"req\":[4,0,1],\"doc\":[3],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":1,\"aro\":1,\"tec\":\"MP 29 • RUTH APABLAZA\",\"ver\":\"Alejandro Godoy\",\"num\":2427}"
+  },
+  {
+   "n": 2426,
+   "ts": 1797264814049,
+   "sol": "Mateo Rosell",
+   "con": "LA EMPRENDEDORA",
+   "sec": "LOGISTICA",
+   "ubi": "comedor del cd ",
+   "desc": "remodelacion de comedor ( demolicion de pared de durlock) ",
+   "f1": "2026-12-15",
+   "f2": "2026-12-15",
+   "an": "15,18,20,22",
+   "by": "Usuario1",
+   "st": "{\"tools\":[18,6],\"fix\":0,\"f1\":\"2026-12-15\",\"h1\":8,\"f2\":\"2026-12-15\",\"h2\":13,\"sol\":\"29\",\"con\":19,\"pers\":[],\"p1\":\"Reynoso Daniel Ojeda martin  Faramiñan Agustín\",\"p2\":\"Reynoso Daniel Ojeda martin  Faramiñan Agustín\",\"desc\":\"remodelacion de comedor ( demolicion de pared de durlock) \",\"sec\":\"LOGISTICA\",\"ubi\":\"comedor del cd \",\"rk\":[12,11,31,4,24,20],\"epp\":[0,2,3,4,7,6,5],\"prot\":[],\"ec\":[],\"org\":[2,1],\"req\":[4,0],\"doc\":[3],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":1,\"aro\":1,\"tec\":\"MP 27 • YANELLA GARVIZU\",\"ver\":\"Alejandro Godoy\",\"num\":2426}"
+  },
+  {
+   "n": 2425,
+   "ts": 1797264598367,
+   "sol": "Valdamarin Paula",
+   "con": "DAFRE",
+   "sec": "LOGISTICA",
+   "ubi": "FRENTE A SERVICIO MEDICO ",
+   "desc": "CORTE Y PICADO DE HORMIGON ",
+   "f1": "2026-12-15",
+   "f2": "2026-12-15",
+   "an": "15,18,20,22",
+   "by": "Usuario1",
+   "st": "{\"tools\":[31,11,13,18,15],\"fix\":0,\"f1\":\"2026-12-15\",\"h1\":8,\"f2\":\"2026-12-15\",\"h2\":17,\"sol\":\"34\",\"con\":65,\"pers\":[],\"p1\":\"CANDIA, Néstor Javier – 20-36199876-7 CANDIA, Pedro Ramón – 23-32303889-9 CANDIA, Sergio Oscar – 20-30956874-6 NOGUERA, Juan Marcelo – 20-23404664-1 NOGUERA, Juan Sebastián – 20-46431844-6\",\"p2\":\"CANDIA, Néstor Javier – 20-36199876-7 CANDIA, Pedro Ramón – 23-32303889-9 CANDIA, Sergio Oscar – 20-30956874-6 NOGUERA, Juan Marcelo – 20-23404664-1 NOGUERA, Juan Sebastián – 20-46431844-6\",\"desc\":\"CORTE Y PICADO DE HORMIGON \",\"sec\":\"LOGISTICA\",\"ubi\":\"FRENTE A SERVICIO MEDICO \",\"rk\":[11,14,31,28,27,24,4,20],\"epp\":[],\"prot\":[],\"ec\":[],\"org\":[],\"req\":[4,0,1],\"doc\":[3],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":1,\"aro\":1,\"tec\":\"MP 29 • RUTH APABLAZA\",\"ver\":\"Alejandro Godoy\",\"num\":2425}"
+  },
+  {
+   "n": 2424,
+   "ts": 1796932004691,
+   "sol": "German Vargas",
+   "con": "JOSE VARGAS",
+   "sec": "LOGISTICA",
+   "ubi": "verificacion (fondo)",
+   "desc": "- Revisión y monitores de tomas de tubos LED.\n\n- revisión y monitoreo de dos tomas de reflector LED\n\n- cambio de tubos de iluminación de gatera 1,2,3",
+   "f1": "2026-12-10",
+   "f2": "2026-12-10",
+   "an": "7,12,17,18,20,21,22,24",
+   "by": "Usuario1",
+   "st": "{\"tools\":[2],\"fix\":0,\"f1\":\"2026-12-10\",\"h1\":13,\"f2\":\"2026-12-10\",\"h2\":17,\"sol\":\"42\",\"con\":17,\"pers\":[],\"p1\":\"Jose Vargas\",\"p2\":\"Jose Vargas\",\"desc\":\"- Revisión y monitores de tomas de tubos LED.\\n\\n- revisión y monitoreo de dos tomas de reflector LED\\n\\n- cambio de tubos de iluminación de gatera 1,2,3\",\"sec\":\"LOGISTICA\",\"ubi\":\"verificacion (fondo)\",\"rk\":[31,6,10,11,12,30,28,27],\"epp\":[0,3,7,6],\"prot\":[1,2,6],\"ec\":[],\"org\":[1,2],\"req\":[4,1,0],\"doc\":[6],\"alt\":\"4\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":1,\"aro\":1,\"tec\":\"MP 1 • SANDRA SANTILLA\",\"ver\":\"Alejandro Godoy\",\"num\":2424}"
+  },
+  {
+   "n": 2423,
+   "ts": 1796837961218,
+   "sol": "Dotta Belen",
+   "con": "*** PERSONAL PROPIO ***",
+   "sec": "LOGISTICA",
+   "ubi": "DOCK DE ENLONADO ",
+   "desc": "REPARACION DE LINEA DE ENLONADO ",
+   "f1": "2026-12-09",
+   "f2": "2026-12-09",
+   "an": "7,9,12,18,20,21,22,24",
+   "by": "Usuario1",
+   "st": "{\"tools\":[2],\"fix\":0,\"f1\":\"2026-12-09\",\"h1\":15,\"f2\":\"2026-12-09\",\"h2\":16,\"sol\":\"1\",\"con\":0,\"pers\":[],\"p1\":\"ESTEBAN CASHMITH\",\"p2\":\"ESTEBAN CASHMITH\",\"desc\":\"REPARACION DE LINEA DE ENLONADO \",\"sec\":\"LOGISTICA\",\"ubi\":\"DOCK DE ENLONADO \",\"rk\":[10,12,11,31,28,27],\"epp\":[0,2,7,6],\"prot\":[1,6,4,2],\"ec\":[],\"org\":[],\"req\":[4,0,1],\"doc\":[6],\"alt\":\"5\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":1,\"aro\":1,\"tec\":\"MP 21 • YESICA PEREZ\",\"ver\":\"Alejandro Godoy\",\"num\":2423}"
+  },
+  {
+   "n": 2422,
+   "ts": 1796837510768,
+   "sol": "Valdamarin Paula",
+   "con": "DAFRE",
+   "sec": "LOGISTICA",
+   "ubi": "FRENTE A SERVICIO MEDICO ",
+   "desc": "CORTE Y PICADO DE HORMIGON ",
+   "f1": "2026-12-10",
+   "f2": "2026-12-10",
+   "an": "15,18,20,22",
+   "by": "Usuario1",
+   "st": "{\"tools\":[31,11,13,18,15],\"fix\":0,\"f1\":\"2026-12-10\",\"h1\":8,\"f2\":\"2026-12-10\",\"h2\":17,\"sol\":\"34\",\"con\":65,\"pers\":[],\"p1\":\"CANDIA, Néstor Javier – 20-36199876-7 CANDIA, Pedro Ramón – 23-32303889-9 CANDIA, Sergio Oscar – 20-30956874-6 NOGUERA, Juan Marcelo – 20-23404664-1 NOGUERA, Juan Sebastián – 20-46431844-6\",\"p2\":\"CANDIA, Néstor Javier – 20-36199876-7 CANDIA, Pedro Ramón – 23-32303889-9 CANDIA, Sergio Oscar – 20-30956874-6 NOGUERA, Juan Marcelo – 20-23404664-1 NOGUERA, Juan Sebastián – 20-46431844-6\",\"desc\":\"CORTE Y PICADO DE HORMIGON \",\"sec\":\"LOGISTICA\",\"ubi\":\"FRENTE A SERVICIO MEDICO \",\"rk\":[11,14,31,28,27,24,4,20],\"epp\":[],\"prot\":[],\"ec\":[],\"org\":[],\"req\":[4,0,1],\"doc\":[3],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":1,\"aro\":1,\"tec\":\"MP 29 • RUTH APABLAZA\",\"ver\":\"Alejandro Godoy\",\"num\":2422}"
+  },
+  {
+   "n": 2421,
+   "ts": 1796819946004,
+   "sol": "Mateo Rosell",
+   "con": "LA EMPRENDEDORA",
+   "sec": "LOGISTICA",
+   "ubi": "comedor del cd ",
+   "desc": "remodelacion de comedor ( demolicion de pared de durlock) ",
+   "f1": "2026-12-09",
+   "f2": "2026-12-09",
+   "an": "15,18,20,22",
+   "by": "Usuario1",
+   "st": "{\"tools\":[18,6],\"fix\":0,\"f1\":\"2026-12-09\",\"h1\":8,\"f2\":\"2026-12-09\",\"h2\":13,\"sol\":\"29\",\"con\":19,\"pers\":[],\"p1\":\"Reynoso Daniel Ojeda martin  Faramiñan Agustín\",\"p2\":\"Reynoso Daniel Ojeda martin  Faramiñan Agustín\",\"desc\":\"remodelacion de comedor ( demolicion de pared de durlock) \",\"sec\":\"LOGISTICA\",\"ubi\":\"comedor del cd \",\"rk\":[12,11,31,4,24,20],\"epp\":[0,2,3,4,7,6,5],\"prot\":[],\"ec\":[],\"org\":[2,1],\"req\":[4,0],\"doc\":[3],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":1,\"aro\":1,\"tec\":\"MP 27 • YANELLA GARVIZU\",\"ver\":\"Alejandro Godoy\",\"num\":2421}"
+  },
+  {
+   "n": 2420,
+   "ts": 1796322322862,
+   "sol": "Valdamarin Paula",
+   "con": "*** PERSONAL PROPIO ***",
+   "sec": "LOGISTICA",
+   "ubi": "calle frente a servicio medico ",
+   "desc": "repavimentacion ",
+   "f1": "2026-12-04",
+   "f2": "2026-12-04",
+   "an": "22",
+   "by": "Usuario1",
+   "st": "{\"tools\":[11,31,18,15,13],\"fix\":0,\"f1\":\"2026-12-04\",\"h1\":8,\"f2\":\"2026-12-04\",\"h2\":18,\"sol\":\"34\",\"con\":0,\"pers\":[],\"p1\":\".\",\"p2\":\".\",\"desc\":\"repavimentacion \",\"sec\":\"LOGISTICA\",\"ubi\":\"calle frente a servicio medico \",\"rk\":[12,11,31,28,27,24],\"epp\":[0,1,2,4,6],\"prot\":[],\"ec\":[],\"org\":[0,2],\"req\":[1,0],\"doc\":[],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":0,\"aro\":0,\"tec\":\"MP 27 • YANELLA GARVIZU\",\"ver\":\"Reyes Facundo\",\"num\":2420}"
+  },
+  {
+   "n": 2419,
+   "ts": 1796210240608,
+   "sol": "Marconi Victor",
+   "con": "AUTOGAS",
+   "sec": "LOGISTICA",
+   "ubi": "TANQUES DE GLP ",
+   "desc": "ABASTECIMIENTO DE TANQUES DE GLP ",
+   "f1": "2026-12-27",
+   "f2": "2026-12-27",
+   "an": "",
+   "st": "{\"fix\":0,\"f1\":\"2026-12-27\",\"h1\":8,\"f2\":\"2026-12-27\",\"h2\":13,\"sol\":\"9\",\"con\":6,\"pers\":[],\"p1\":\"Agostinelli Marcelo\",\"p2\":\"Agostinelli Marcelo\",\"desc\":\"ABASTECIMIENTO DE TANQUES DE GLP \",\"sec\":\"LOGISTICA\",\"ubi\":\"TANQUES DE GLP \",\"rk\":[11,3,31],\"epp\":[0,2,3,6],\"prot\":[],\"ec\":[],\"org\":[],\"req\":[],\"doc\":[],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":0,\"aro\":0,\"tec\":\"\",\"ver\":\"Reyes Facundo\",\"num\":2419}"
+  },
+  {
+   "n": 2418,
+   "ts": 1796158361101,
+   "sol": "Dotta Belen",
+   "con": "*** PERSONAL PROPIO ***",
+   "sec": "LOGISTICA",
+   "ubi": "tanques de GLP",
+   "desc": "colocacion de cerradura en puerta de tanques de GLP",
+   "f1": "2026-12-02",
+   "f2": "2026-12-02",
+   "an": "15,18,20,22",
+   "by": "Usuario1",
+   "st": "{\"tools\":[10,9],\"fix\":0,\"f1\":\"2026-12-02\",\"h1\":8,\"f2\":\"2026-12-02\",\"h2\":13,\"sol\":\"1\",\"con\":0,\"pers\":[],\"p1\":\"Esteban Cashmith\",\"p2\":\"Esteban Cashmith\",\"desc\":\"colocacion de cerradura en puerta de tanques de GLP\",\"sec\":\"LOGISTICA\",\"ubi\":\"tanques de GLP\",\"rk\":[31,28,27,4,11],\"epp\":[0,1,6,3,2],\"prot\":[],\"ec\":[],\"org\":[0,3,1,2],\"req\":[4,0,1],\"doc\":[3],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":1,\"aro\":1,\"tec\":\"MP 8 • FACUNDO REYES\",\"ver\":\"Alejandro Godoy\",\"num\":2418}"
+  },
+  {
+   "n": 2417,
+   "ts": 1795802065618,
+   "sol": "Mateo Rosell",
+   "con": "TECNOSERV",
+   "sec": "LOGISTICA",
+   "ubi": "taller de lavado",
+   "desc": "trabajo para el arreglo de la maquina de limpieza\n",
+   "f1": "2026-11-30",
+   "f2": "2026-11-30",
+   "an": "",
+   "by": "Usuario1",
+   "st": "{\"tools\":[],\"fix\":0,\"f1\":\"2026-11-30\",\"h1\":9,\"f2\":\"2026-11-30\",\"h2\":16,\"sol\":\"29\",\"con\":30,\"pers\":[],\"p1\":\"Luciano Fernández y Daniel Gamboa\",\"p2\":\"Luciano Fernández \",\"desc\":\"trabajo para el arreglo de la maquina de limpieza\\n\",\"sec\":\"LOGISTICA\",\"ubi\":\"taller de lavado\",\"rk\":[28,27,11,31],\"epp\":[0,1,6,2],\"prot\":[],\"ec\":[],\"org\":[],\"req\":[],\"doc\":[],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":0,\"aro\":0,\"tec\":\"\",\"ver\":\"Reyes Facundo\",\"num\":2417}"
+  },
+  {
+   "n": 2416,
+   "ts": 1795800421202,
+   "sol": "Valdamarin Paula",
+   "con": "VECTOR",
+   "sec": "LOGISTICA",
+   "ubi": "warehouse",
+   "desc": "reparación de techo y colocación de red anticaída ",
+   "f1": "2026-11-28",
+   "f2": "2026-11-28",
+   "an": "12,18,20,22,24",
+   "by": "Usuario1",
+   "st": "{\"tools\":[22,7,5,2],\"fix\":0,\"f1\":\"2026-11-28\",\"h1\":8,\"f2\":\"2026-11-28\",\"h2\":16,\"sol\":\"34\",\"con\":58,\"pers\":[],\"p1\":\"Santiago Salas leandro puente Martin Serrano\",\"p2\":\" leandro puente\",\"desc\":\"reparación de techo y colocación de red anticaída \",\"sec\":\"LOGISTICA\",\"ubi\":\"warehouse\",\"rk\":[11,31,10],\"epp\":[2,0,7,6],\"prot\":[1,2,9],\"ec\":[],\"org\":[0,2,3],\"req\":[4,1,0],\"doc\":[6],\"alt\":\"6\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":1,\"aro\":1,\"tec\":\"MP 24 • PABLO SCURRA\",\"ver\":\"Alejandro Godoy\",\"num\":2416}"
+  },
+  {
+   "n": 2415,
+   "ts": 1795799131261,
+   "sol": "Mateo Rosell",
+   "con": "LA EMPRENDEDORA",
+   "sec": "LOGISTICA",
+   "ubi": "CD",
+   "desc": "pintura de fachada",
+   "f1": "2026-11-28",
+   "f2": "2026-11-28",
+   "an": "",
+   "by": "Usuario1",
+   "st": "{\"tools\":[],\"fix\":0,\"f1\":\"2026-11-28\",\"h1\":7,\"f2\":\"2026-11-28\",\"h2\":19,\"sol\":\"29\",\"con\":19,\"pers\":[],\"p1\":\"Agustín Faramiñan Ángel Fernández  Santiago Pizzuto Daniel Reynoso\",\"p2\":\"Agustín Faramiñan \",\"desc\":\"pintura de fachada\",\"sec\":\"LOGISTICA\",\"ubi\":\"CD\",\"rk\":[28,27,31],\"epp\":[0,2,6],\"prot\":[],\"ec\":[],\"org\":[],\"req\":[],\"doc\":[],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":0,\"aro\":0,\"tec\":\"\",\"ver\":\"Mariano Fernandez\",\"num\":2415}"
+  },
+  {
+   "n": 2414,
+   "ts": 1795793505764,
+   "sol": "Mateo Rosell",
+   "con": "BIOSERV",
+   "sec": "LOGISTICA",
+   "ubi": "CD",
+   "desc": "FUMIGACION DE PALOMAS",
+   "f1": "2026-11-29",
+   "f2": "2026-11-29",
+   "an": "",
+   "by": "Usuario1",
+   "st": "{\"tools\":[],\"fix\":0,\"f1\":\"2026-11-29\",\"h1\":9,\"f2\":\"2026-11-29\",\"h2\":17,\"sol\":\"29\",\"con\":64,\"pers\":[],\"p1\":\"Pablo garces Angel weyrich\",\"p2\":\"Pablo garces Angel weyrich\",\"desc\":\"FUMIGACION DE PALOMAS\",\"sec\":\"LOGISTICA\",\"ubi\":\"CD\",\"rk\":[11,28,27,31],\"epp\":[2,0,6],\"prot\":[],\"ec\":[],\"org\":[],\"req\":[],\"doc\":[],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":0,\"aro\":0,\"tec\":\"\",\"ver\":\"Ficarra Gerardo\",\"num\":2414}"
+  },
+  {
+   "n": 2413,
+   "ts": 1795778641804,
+   "sol": "Marconi Victor",
+   "con": "SYNKRO",
+   "sec": "LOGISTICA",
+   "ubi": "taller de zorras",
+   "desc": "alibración de Telemetría en Zorras con tensión de 24V DC.",
+   "f1": "2026-11-27",
+   "f2": "2026-11-27",
+   "an": "17",
+   "by": "Usuario1",
+   "st": "{\"tools\":[],\"fix\":0,\"f1\":\"2026-11-27\",\"h1\":8,\"f2\":\"2026-11-27\",\"h2\":13,\"sol\":\"9\",\"con\":27,\"pers\":[],\"p1\":\"Nahuel ....\",\"p2\":\"Nahuel .....\",\"desc\":\"alibración de Telemetría en Zorras con tensión de 24V DC.\",\"sec\":\"LOGISTICA\",\"ubi\":\"taller de zorras\",\"rk\":[11,31,28,27,29],\"epp\":[0,6,2],\"prot\":[],\"ec\":[],\"org\":[],\"req\":[0],\"doc\":[],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":0,\"aro\":0,\"tec\":\"\",\"ver\":\"Alejandro Godoy\",\"num\":2413}"
+  },
+  {
+   "n": 2412,
+   "ts": 1795719069607,
+   "sol": "Duarte Nahir",
+   "con": "FUEGOS DEL SUR",
+   "sec": "LOGISTICA",
+   "ubi": "ventanas de cd ",
+   "desc": "colocacion de vinilos ",
+   "f1": "2026-11-27",
+   "f2": "2026-11-27",
+   "an": "",
+   "by": "Usuario1",
+   "st": "{\"tools\":[24],\"fix\":0,\"f1\":\"2026-11-27\",\"h1\":8,\"f2\":\"2026-11-27\",\"h2\":13,\"sol\":\"18\",\"con\":14,\"pers\":[],\"p1\":\"DE SALVIO\\tDIEGO\\t25306859\\t20253068591 2\\tMONZON\\tDIEGO\\t32721557\\t20327215575 3\\tVILLALBA\\tEDUARDO\\t26917802\\t20269178028 4\\tVILLALBA\\tJULIAN\\t42000766\\t20420007664 5\\tVILLAN\\tEZEQUIEL\\t38687222\\t20386872229 6\\tZALAZAR\\tSANTIAGO\\t37611570\\t20376115705\",\"p2\":\"DE SALVIO\\tDIEGO\\t25306859\\t20253068591 2\\tMONZON\\tDIEGO\\t32721557\\t20327215575 3\\tVILLALBA\\tEDUARDO\\t26917802\\t20269178028 4\\tVILLALBA\\tJULIAN\\t42000766\\t20420007664 5\\tVILLAN\\tEZEQUIEL\\t38687222\\t20386872229 6\\tZALAZAR\\tSANTIAGO\\t37611570\\t20376115705\",\"desc\":\"colocacion de vinilos \",\"sec\":\"LOGISTICA\",\"ubi\":\"ventanas de cd \",\"rk\":[11,31,28,27],\"epp\":[2,0,5],\"prot\":[],\"ec\":[],\"org\":[],\"req\":[],\"doc\":[],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":0,\"aro\":0,\"tec\":\"\",\"ver\":\"Reyes Facundo\",\"num\":2412}"
+  },
+  {
+   "n": 2411,
+   "ts": 1795687818297,
+   "sol": "Mateo Rosell",
+   "con": "EZCA",
+   "sec": "LOGISTICA",
+   "ubi": "ventanas del CD ",
+   "desc": "limpieza de vidrios ",
+   "f1": "2026-11-26",
+   "f2": "2026-11-26",
+   "an": "7,12,18,20,21,22,24",
+   "st": "{\"tools\":[2],\"fix\":0,\"f1\":\"2026-11-26\",\"h1\":8,\"f2\":\"2026-11-26\",\"h2\":17,\"sol\":\"29\",\"con\":13,\"pers\":[],\"p1\":\"Jonatan Sepúlveda - 30535064 Gustavo Ramírez - 28026802 Juan Carlos balderas - 25473497\",\"p2\":\"Jonatan Sepúlveda - 30535064 Gustavo Ramírez - 28026802 Juan Carlos balderas - 25473497\",\"desc\":\"limpieza de vidrios \",\"sec\":\"LOGISTICA\",\"ubi\":\"ventanas del CD \",\"rk\":[10,11,31,28,27],\"epp\":[0,2,3,6,7],\"prot\":[6,2,1],\"ec\":[],\"org\":[],\"req\":[4],\"doc\":[6],\"alt\":\"4\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":1,\"aro\":1,\"tec\":\"MP 9 • LUCIANA KEEGAN\",\"ver\":\"Reyes Facundo\",\"num\":2411}"
+  },
+  {
+   "n": 2410,
+   "ts": 1795637724830,
+   "sol": "Valdamarin Paula",
+   "con": "VECTOR",
+   "sec": "LOGISTICA",
+   "ubi": "warehouse",
+   "desc": "reparacion de techo",
+   "f1": "2026-11-27",
+   "f2": "2026-11-27",
+   "an": "12,18,20,22,24",
+   "st": "{\"tools\":[22,7,5],\"fix\":0,\"f1\":\"2026-11-27\",\"h1\":8,\"f2\":\"2026-11-27\",\"h2\":13,\"sol\":\"34\",\"con\":58,\"pers\":[],\"p1\":\".\",\"p2\":\".\",\"desc\":\"reparacion de techo\",\"sec\":\"LOGISTICA\",\"ubi\":\"warehouse\",\"rk\":[11,31,10],\"epp\":[2,0,7,6],\"prot\":[1,2,9],\"ec\":[],\"org\":[0,2,3],\"req\":[4,1,0],\"doc\":[6],\"alt\":\"6\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":1,\"aro\":1,\"tec\":\"MP 24 • PABLO SCURRA\",\"ver\":\"Alejandro Godoy\",\"num\":2410}"
+  },
+  {
+   "n": 2409,
+   "ts": 1795607260520,
+   "sol": "Perez Yesica",
+   "con": "JOSE VARGAS",
+   "sec": "LOGISTICA",
+   "ubi": "sorting ",
+   "desc": "cambio de luminaria",
+   "f1": "2026-11-25",
+   "f2": "2026-11-25",
+   "an": "7,12,18,20,21,22,24",
+   "st": "{\"tools\":[2],\"fix\":0,\"f1\":\"2026-11-25\",\"h1\":8,\"f2\":\"2026-11-25\",\"h2\":17,\"sol\":\"25\",\"con\":17,\"pers\":[],\"p1\":\"Jose Vargas \",\"p2\":\"Jose Vargas\",\"desc\":\"cambio de luminaria\",\"sec\":\"LOGISTICA\",\"ubi\":\"sorting \",\"rk\":[11,31,28,27,10],\"epp\":[2,0,3,7,6],\"prot\":[6,1,2],\"ec\":[],\"org\":[],\"req\":[4],\"doc\":[6],\"alt\":\"4\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":1,\"aro\":1,\"tec\":\"MP 8 • FACUNDO REYES\",\"ver\":\"Alejandro Godoy\",\"num\":2409}"
+  },
+  {
+   "n": 2408,
+   "ts": 1795529158915,
+   "sol": "Dotta Belen",
+   "con": "JOSE VARGAS",
+   "sec": "OTRO",
+   "ubi": "ingreso GLP",
+   "desc": "colocacion de proyector ",
+   "f1": "2026-11-24",
+   "f2": "2026-11-24",
+   "an": "12,18,20,22,24",
+   "st": "{\"tools\":[2],\"fix\":0,\"f1\":\"2026-11-24\",\"h1\":13,\"f2\":\"2026-11-24\",\"h2\":17,\"sol\":\"1\",\"con\":17,\"pers\":[],\"p1\":\"Jose Vargas\",\"p2\":\"Jose Vargas\",\"desc\":\"colocacion de proyector \",\"sec\":\"OTRO\",\"ubi\":\"ingreso GLP\",\"rk\":[10,11,31],\"epp\":[0,2,3],\"prot\":[2,1],\"ec\":[],\"org\":[],\"req\":[4],\"doc\":[6],\"alt\":\"3\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":1,\"aro\":1,\"tec\":\"MP 8 • FACUNDO REYES\",\"ver\":\"Alejandro Godoy\",\"num\":2408}"
+  },
+  {
+   "n": 2407,
+   "ts": 1795098177578,
+   "sol": "Perez Yesica",
+   "con": "FUEGOS DEL SUR",
+   "sec": "OTRO",
+   "ubi": "cd",
+   "desc": "colocacion de carteleria",
+   "f1": "2026-11-19",
+   "f2": "2026-11-19",
+   "an": "",
+   "st": "{\"tools\":[],\"fix\":0,\"f1\":\"2026-11-19\",\"h1\":11,\"f2\":\"2026-11-19\",\"h2\":18,\"sol\":\"25\",\"con\":14,\"pers\":[],\"p1\":\".\",\"p2\":\".\",\"desc\":\"colocacion de carteleria\",\"sec\":\"OTRO\",\"ubi\":\"cd\",\"rk\":[11,31,28],\"epp\":[0,2,6],\"prot\":[],\"ec\":[],\"org\":[],\"req\":[],\"doc\":[],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":0,\"aro\":0,\"tec\":\"\",\"ver\":\"Reyes Facundo\",\"num\":2407}"
+  },
+  {
+   "n": 2406,
+   "ts": 1793992499258,
+   "sol": "Mateo Rosell",
+   "con": "TECNOLED",
+   "sec": "LOGISTICA",
+   "ubi": "cuarto de maquinas",
+   "desc": "arreglo de las pantallas del CD",
+   "f1": "2026-11-10",
+   "f2": "2026-11-10",
+   "an": "",
+   "st": "{\"tools\":[],\"fix\":0,\"f1\":\"2026-11-10\",\"h1\":8,\"f2\":\"2026-11-10\",\"h2\":17,\"sol\":\"29\",\"con\":29,\"pers\":[],\"p1\":\"Agustin Panatti \",\"p2\":\"Agustin Panatti \",\"desc\":\"arreglo de las pantallas del CD\",\"sec\":\"LOGISTICA\",\"ubi\":\"cuarto de maquinas\",\"rk\":[11,31,28,27],\"epp\":[2,0,6],\"prot\":[],\"ec\":[],\"org\":[],\"req\":[],\"doc\":[],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":0,\"aro\":0,\"tec\":\"\",\"ver\":\"Reyes Facundo\",\"num\":2406}"
+  },
+  {
+   "n": 2405,
+   "ts": 1793967394875,
+   "sol": "Perez Yesica",
+   "con": "CESETTI",
+   "sec": "LOGISTICA",
+   "ubi": "estacion de carga de camion electrico ",
+   "desc": "instalacion de gps camion electrico levon ",
+   "f1": "2026-11-06",
+   "f2": "2026-11-06",
+   "an": "",
+   "st": "{\"tools\":[],\"fix\":0,\"f1\":\"2026-11-06\",\"h1\":9,\"f2\":\"2026-11-06\",\"h2\":16,\"sol\":\"25\",\"con\":35,\"pers\":[],\"p1\":\"leonel pereyra\",\"p2\":\"leonel pereyra\",\"desc\":\"instalacion de gps camion electrico levon \",\"sec\":\"LOGISTICA\",\"ubi\":\"estacion de carga de camion electrico \",\"rk\":[31,28,27],\"epp\":[2,6,0],\"prot\":[],\"ec\":[],\"org\":[],\"req\":[],\"doc\":[],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":0,\"aro\":0,\"tec\":\"\",\"ver\":\"Barboza Hernan\",\"num\":2405}"
+  },
+  {
+   "n": 2404,
+   "ts": 1793801893274,
+   "sol": "Duarte Nahir",
+   "con": "VIA DIGITAL",
+   "sec": "OTRO",
+   "ubi": "Gateras ingreso ",
+   "desc": "Conexión de cámaras LPR",
+   "f1": "2026-11-06",
+   "f2": "2026-11-06",
+   "an": "",
+   "st": "{\"tools\":[],\"fix\":0,\"f1\":\"2026-11-06\",\"h1\":8,\"f2\":\"2026-11-06\",\"h2\":17,\"sol\":\"18\",\"con\":32,\"pers\":[],\"p1\":\"- Pedro Quarleri - DNI 32527985  - Diego Dos Santos - DNI 47031145  - Rodrigo Kedikian DNI 26725180\",\"p2\":\" Rodrigo Kedikian\",\"desc\":\"Conexión de cámaras LPR\",\"sec\":\"OTRO\",\"ubi\":\"Gateras ingreso \",\"rk\":[31,27,28,11],\"epp\":[],\"prot\":[],\"ec\":[],\"org\":[],\"req\":[],\"doc\":[],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":0,\"aro\":0,\"tec\":\"\",\"ver\":\"Reyes Facundo\",\"num\":2404}"
+  },
+  {
+   "n": 2403,
+   "ts": 1793738388933,
+   "sol": "Luis Manzione",
+   "con": "ENVAIRO",
+   "sec": "OTRO",
+   "ubi": "ISLA DE SCRAP",
+   "desc": "VERIFICACION DE CAMBIO DE RODAMIENTO DE MOLINO",
+   "f1": "2026-11-04",
+   "f2": "2026-11-04",
+   "an": "18,20,22",
+   "st": "{\"tools\":[],\"fix\":0,\"f1\":\"2026-11-04\",\"h1\":8,\"f2\":\"2026-11-04\",\"h2\":16,\"sol\":\"23\",\"con\":9,\"pers\":[],\"p1\":\"Juan Gómez y Julio Machado\",\"p2\":\"Julio Machado\",\"desc\":\"VERIFICACION DE CAMBIO DE RODAMIENTO DE MOLINO\",\"sec\":\"OTRO\",\"ubi\":\"ISLA DE SCRAP\",\"rk\":[11,31,6],\"epp\":[],\"prot\":[],\"ec\":[],\"org\":[],\"req\":[4,1,0],\"doc\":[],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":1,\"aro\":1,\"tec\":\"MP 29 • RUTH APABLAZA\",\"ver\":\"Reyes Facundo\",\"num\":2403}"
+  },
+  {
+   "n": 2402,
+   "ts": 1793714479006,
+   "sol": "Perez Yesica",
+   "con": "RP SEGURIDAD ELECTRONICA",
+   "sec": "OTRO",
+   "ubi": "warehouse",
+   "desc": "verificacion de red de incendio ",
+   "f1": "2026-11-03",
+   "f2": "2026-11-03",
+   "an": "",
+   "st": "{\"tools\":[],\"fix\":0,\"f1\":\"2026-11-03\",\"h1\":11,\"f2\":\"2026-11-03\",\"h2\":15,\"sol\":\"25\",\"con\":26,\"pers\":[],\"p1\":\"jesus \",\"p2\":\"jesus \",\"desc\":\"verificacion de red de incendio \",\"sec\":\"OTRO\",\"ubi\":\"warehouse\",\"rk\":[31,28,27,11],\"epp\":[],\"prot\":[],\"ec\":[],\"org\":[],\"req\":[],\"doc\":[],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":0,\"aro\":0,\"tec\":\"\",\"ver\":\"Reyes Facundo\",\"num\":2402}"
+  },
+  {
+   "n": 2401,
+   "ts": 1793709857561,
+   "sol": "Perez Yesica",
+   "con": "CESETTI",
+   "sec": "LOGISTICA",
+   "ubi": "estacion de carga de camion electrico ",
+   "desc": "instalacion de gps camion electrico levon ",
+   "f1": "2026-11-03",
+   "f2": "2026-11-03",
+   "an": "",
+   "st": "{\"tools\":[],\"fix\":0,\"f1\":\"2026-11-03\",\"h1\":9,\"f2\":\"2026-11-03\",\"h2\":16,\"sol\":\"25\",\"con\":35,\"pers\":[],\"p1\":\"leonel pereyra\",\"p2\":\"leonel pereyra\",\"desc\":\"instalacion de gps camion electrico levon \",\"sec\":\"LOGISTICA\",\"ubi\":\"estacion de carga de camion electrico \",\"rk\":[31,28,27],\"epp\":[2,6,0],\"prot\":[],\"ec\":[],\"org\":[],\"req\":[],\"doc\":[],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":0,\"aro\":0,\"tec\":\"\",\"ver\":\"Barboza Hernan\",\"num\":2401}"
+  },
+  {
+   "n": 2400,
+   "ts": 1793279335476,
+   "sol": "Perez Yesica",
+   "con": "FUEGOS DEL SUR",
+   "sec": "OTRO",
+   "ubi": "WAREHOUSE",
+   "desc": "COLOCACION DE CARTELERIA ",
+   "f1": "2026-10-29",
+   "f2": "2026-10-29",
+   "an": "",
+   "st": "{\"tools\":[8],\"fix\":0,\"f1\":\"2026-10-29\",\"h1\":10,\"f2\":\"2026-10-29\",\"h2\":18,\"sol\":\"25\",\"con\":14,\"pers\":[],\"p1\":\"DE SALVIO\\tDIEGO,\\t MONZON DIEGO,\\t VILLALBA JULIAN,\\t VILLALBA\\tEDUARDO,  ZALAZAR\\tSANTIAGO\",\"p2\":\"DE SALVIO\\tDIEGO\",\"desc\":\"COLOCACION DE CARTELERIA \",\"sec\":\"OTRO\",\"ubi\":\"WAREHOUSE\",\"rk\":[11,24,28,27,31],\"epp\":[0,2,6],\"prot\":[],\"ec\":[],\"org\":[2],\"req\":[],\"doc\":[],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":0,\"aro\":0,\"tec\":\"\",\"ver\":\"Reyes Facundo\",\"num\":2400}"
+  },
+  {
+   "n": 2399,
+   "ts": 1792515755771,
+   "sol": "Perez Yesica",
+   "con": "CESETTI",
+   "sec": "LOGISTICA",
+   "ubi": "sector de carga de camioneta electrica ",
+   "desc": "instalacion de GPS en camioneta ",
+   "f1": "2026-10-20",
+   "f2": "2026-10-20",
+   "an": "",
+   "st": "{\"fix\":0,\"f1\":\"2026-10-20\",\"h1\":8,\"f2\":\"2026-10-20\",\"h2\":13,\"sol\":\"25\",\"con\":35,\"pers\":[],\"p1\":\"Matías Flores\",\"p2\":\"Matías Flores\",\"desc\":\"instalacion de GPS en camioneta \",\"sec\":\"LOGISTICA\",\"ubi\":\"sector de carga de camioneta electrica \",\"rk\":[12,11,31,28,27],\"epp\":[2,0,6],\"prot\":[],\"ec\":[],\"org\":[],\"req\":[],\"doc\":[],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":0,\"aro\":0,\"tec\":\"\",\"ver\":\"Barboza Hernan\",\"num\":2399}"
+  },
+  {
+   "n": 2398,
+   "ts": 1792503000170,
+   "sol": "Mateo Rosell",
+   "con": "RN CLIMATIZACIONES",
+   "sec": "LOGISTICA",
+   "ubi": "GERENCIA Y COMEDOR",
+   "desc": "COLOCACION DE TURBINAS",
+   "f1": "2026-10-20",
+   "f2": "2026-10-20",
+   "an": "",
+   "st": "{\"fix\":0,\"f1\":\"2026-10-20\",\"h1\":8,\"f2\":\"2026-10-20\",\"h2\":17,\"sol\":\"29\",\"con\":62,\"pers\":[],\"p1\":\"Javier Noel Lucas iglesias Dimarco Miguel\",\"p2\":\"Javier Noel\",\"desc\":\"COLOCACION DE TURBINAS\",\"sec\":\"LOGISTICA\",\"ubi\":\"GERENCIA Y COMEDOR\",\"rk\":[11,31],\"epp\":[0,2,6],\"prot\":[],\"ec\":[],\"org\":[],\"req\":[],\"doc\":[],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":0,\"aro\":0,\"tec\":\"\",\"ver\":\"Perez Yesica\",\"num\":2398}"
+  },
+  {
+   "n": 2397,
+   "ts": 1792499653180,
+   "sol": "Perez Yesica",
+   "con": "LA EMPRENDEDORA",
+   "sec": "LOGISTICA",
+   "ubi": "OFICINA DE SUPERVISORES WH ",
+   "desc": "COLOCACION DE PISO",
+   "f1": "2026-10-20",
+   "f2": "2026-10-20",
+   "an": "22",
+   "st": "{\"fix\":0,\"f1\":\"2026-10-20\",\"h1\":8,\"f2\":\"2026-10-20\",\"h2\":13,\"sol\":\"25\",\"con\":19,\"pers\":[],\"p1\":\"Salinas Enzo\",\"p2\":\"Salinas Enzo Y Ojeda Martín\",\"desc\":\"COLOCACION DE PISO\",\"sec\":\"LOGISTICA\",\"ubi\":\"OFICINA DE SUPERVISORES WH \",\"rk\":[6,11,24,31,19],\"epp\":[0,1,2,6],\"prot\":[],\"ec\":[],\"org\":[1,3,2],\"req\":[1],\"doc\":[],\"alt\":\"\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":0,\"aro\":0,\"tec\":\"MP 29 • RUTH APABLAZA\",\"ver\":\"Reyes Facundo\",\"num\":2397}"
+  },
+  {
+   "n": 2396,
+   "ts": 1792498881277,
+   "sol": "Perez Yesica",
+   "con": "SIS",
+   "sec": "LOGISTICA",
+   "ubi": "TECHO WH ",
+   "desc": "VERIFICACION LINEA DE VIDA ",
+   "f1": "2026-10-20",
+   "f2": "2026-10-20",
+   "an": "7,12,18,20,21,22,24",
+   "st": "{\"fix\":0,\"f1\":\"2026-10-20\",\"h1\":8,\"f2\":\"2026-10-20\",\"h2\":13,\"sol\":\"25\",\"con\":63,\"pers\":[],\"p1\":\"SANDRA SANTILLAN, QLUIS CESPEDES Y CHRISTIAN GARRAZAN \",\"p2\":\"SANDRA SANTILLAN\",\"desc\":\"VERIFICACION LINEA DE VIDA \",\"sec\":\"LOGISTICA\",\"ubi\":\"TECHO WH \",\"rk\":[11,10,27,31],\"epp\":[2,6],\"prot\":[0,1,6,9,2],\"ec\":[],\"org\":[0,3,2],\"req\":[4,1],\"doc\":[6],\"alt\":\"12\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":1,\"aro\":1,\"tec\":\"MP 1 • SANDRA SANTILLA\",\"ver\":\"Reyes Facundo\",\"num\":2396}"
+  },
+  {
+   "n": 2395,
+   "ts": 1792498235614,
+   "sol": "Mariano Fernandez",
+   "con": "RONGOA",
+   "sec": "LOGISTICA",
+   "ubi": "totral cd ",
+   "desc": "limpieza de camaras",
+   "f1": "2026-10-20",
+   "f2": "2026-10-20",
+   "an": "7,9,12,18,20,21,22,24",
+   "st": "{\"fix\":0,\"f1\":\"2026-10-20\",\"h1\":9,\"f2\":\"2026-10-20\",\"h2\":17,\"sol\":\"40\",\"con\":60,\"pers\":[],\"p1\":\"Carlos Baez y Nicolas Hernandez\",\"p2\":\"Carlos Baez\",\"desc\":\"limpieza de camaras\",\"sec\":\"LOGISTICA\",\"ubi\":\"totral cd \",\"rk\":[10,11,28,27,31],\"epp\":[0,2,3],\"prot\":[1,4,2,6],\"ec\":[],\"org\":[0,3],\"req\":[4,1,0],\"doc\":[6],\"alt\":\"3.8\",\"ecs\":\"\",\"loto\":0,\"opl\":\"\",\"cri\":1,\"aro\":1,\"tec\":\"MP 27 • YANELLA GARVIZU\",\"ver\":\"Reyes Facundo\",\"num\":2395}"
+  }
+ ]
+}
